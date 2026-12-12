@@ -8,7 +8,7 @@ import crypto from 'node:crypto';
 const [manifestPath,outputPath]=process.argv.slice(2);
 if(!manifestPath||!outputPath)throw new Error('Usage: node upload-batch.mjs <private-input.json> <result-manifest.json>');
 const manifest=JSON.parse(await fs.readFile(manifestPath,'utf8'));
-if(!Array.isArray(manifest.files)||manifest.files.length<1||manifest.files.length>20)throw new Error('Provide 1â€“20 files');
+if(!Array.isArray(manifest.files)||manifest.files.length<1||manifest.files.length>20)throw new Error('Provide 1–20 files');
 const results=new Array(manifest.files.length);let next=0,saving=Promise.resolve();
 function persist(){const data=JSON.stringify({files:results.filter(Boolean)},null,2)+'\n';saving=saving.then(async()=>{const temporary=outputPath+'.tmp';await fs.writeFile(temporary,data,{mode:0o600});await fs.rename(temporary,outputPath)});return saving;}
 async function worker(){while(next<manifest.files.length){const index=next++,entry=manifest.files[index],p=entry.prepared?.data || entry.prepared;try{
