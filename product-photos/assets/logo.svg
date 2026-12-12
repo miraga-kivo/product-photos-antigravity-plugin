@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E1815"/>
+      <stop offset="100%" stop-color="#35261D"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6B856"/>
+      <stop offset="100%" stop-color="#E07A38"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <rect x="10" y="10" width="108" height="108" rx="22" fill="none" stroke="#F6B856" stroke-opacity="0.28" stroke-width="2"/>
+  <!-- Stacked RGBA Design Layers -->
+  <path d="M64 88L28 70L64 52L100 70Z" fill="#E07A38" fill-opacity="0.32" stroke="#F6B856" stroke-width="2"/>
+  <path d="M64 74L28 56L64 38L100 56Z" fill="#F6B856" fill-opacity="0.24" stroke="#FBD38D" stroke-width="2"/>
+  <!-- Center Product Cutout Diamond -->
+  <path d="M64 24L84 44L64 64L44 44Z" fill="url(#gold)"/>
+  <circle cx="64" cy="44" r="7" fill="#1E1815"/>
+  <!-- Corner Crop Marks -->
+  <path d="M24 34V24H34M94 24H104V34M24 94V104H34M94 104H104V94" fill="none" stroke="#FFF4DF" stroke-width="3" stroke-linecap="round"/>
+</svg>
