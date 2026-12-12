@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "product-photos",
+  "displayName": "Product Photos",
+  "version": "1.1.0",
+  "description": "Create product photos, edit selected details and separate layers using Seedream 5.5 or Google Banana 3. Save original SKUs and reusable outputs.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "PixVoxa",
+    "url": "https://pixvoxa.com"
+  },
+  "homepage": "https://pixvoxa.com/en/mcp",
+  "keywords": [
+    "creative",
+    "productivity",
+    "projects"
+  ],
+  "skills": "./skills/",
+  "suggestedPrompts": [
+    "Turn these product photos into white-background 4K listing images. Show the quote first.",
+    "Use this approved sample as the scene reference for the next SKU batch, preserving each camera angle.",
+    "Reopen my last product project, find the delivered images, and export the ERP-ready package."
+  ],
+  "license": "MIT"
+}
