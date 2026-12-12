@@ -5,7 +5,7 @@ description: Perform Banana 3 or Seedream 5.5 layer decomposition (up to 99 RGBA
 
 # Product Photo Revision, Layer Editing & Multi-Turn Consistency
 
-Choose `modelId` on every `photo_quote`: `seedream-5-5` (default) or `gemini-nano-banana-3` (Banana 3). Keep pure white and standalone RGBA on Seedream. Banana 3 supports scenes, precise edits and 3â€“6 full-canvas layers (2â€“5 foreground plus base, no OCR). Quote model, tier and maximum, never switch silently. The Seedream layer limits below apply only to Seedream.
+Choose `modelId` on every `photo_quote`: `seedream-5-5` (default) or `gemini-nano-banana-3` (Banana 3). Keep pure white and standalone RGBA on Seedream. Banana 3 supports scenes, precise edits and 3–6 full-canvas layers (2–5 foreground plus base, no OCR). Quote model, tier and maximum, never switch silently. The Seedream layer limits below apply only to Seedream.
 
 1. Connect `/mcp/photos` and reopen the existing project via `creative_projects_context` so you work on saved originals, SKU items, and past delivered outputs instead of starting from scratch.
 2. **Layer Decomposition & Zero-Credit Recomposition** (for promo posters, banners, or multi-SKU template reuse):
