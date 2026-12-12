@@ -23,4 +23,4 @@ Originals and results are saved by project, fixed category, file version and run
 
 ## License
 
-[MIT](LICENSE) Â· Copyright (c) 2026 Mira AI Limited. The license covers this plugin bundle. Hosted services and usage credits are separate.
+[MIT](LICENSE) · Copyright (c) 2026 Mira AI Limited. The license covers this plugin bundle. Hosted services and usage credits are separate.
